@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://blog.infinityschool.online/sitemap.xml
